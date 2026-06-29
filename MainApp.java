@@ -138,14 +138,14 @@ public class MainApp extends Application {
         fechar.setStyle("-fx-text-fill: " + RED + ";");
         meio.setStyle("-fx-text-fill: #d4a017;");
         abrir.setStyle("-fx-text-fill: " + GREEN + ";");
-        Label barraTexto = new Label("NFPeças Moto — Login");
+        Label barraTexto = new Label("MotoPeças Brasil — Login");
         barraTexto.setStyle("-fx-text-fill: #c8d6ea; -fx-font-size: 12px; -fx-font-weight: bold;");
         HBox barra = new HBox(6, fechar, meio, abrir, barraTexto);
         barra.setStyle("-fx-background-color: " + NAVY + "; -fx-padding: 8 10;");
 
         Label logo = new Label("🏍️");
         logo.setStyle("-fx-background-color: " + NAVY + "; -fx-text-fill: white; -fx-font-size: 24px; -fx-padding: 8;");
-        Label titulo = new Label("NFPeças Moto");
+        Label titulo = new Label("MotoPeças Brasil");
         titulo.setStyle("-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: " + NAVY + ";");
         Label texto = new Label("");
         texto.setStyle("-fx-text-fill: " + GRAY + ";");
@@ -168,7 +168,7 @@ public class MainApp extends Application {
         Label status = new Label(" ");
         status.setStyle("-fx-background-color: #c8ccd8; -fx-text-fill: " + GRAY + "; -fx-font-size: 11px; -fx-padding: 5 10;");
         VBox tela = new VBox(0, barra, form, status);
-        stage.setTitle("NFPeças Moto - Login");
+        stage.setTitle("MotoPeças Brasil - Login");
         stage.setScene(new Scene(tela, 340, 360));
         stage.setMaximized(false);
         stage.setWidth(380);
@@ -414,7 +414,7 @@ public class MainApp extends Application {
         fechar.setStyle("-fx-text-fill: " + RED + ";");
         meio.setStyle("-fx-text-fill: #d4a017;");
         abrir.setStyle("-fx-text-fill: " + GREEN + ";");
-        Label titulo = new Label("NFPeças Moto — Emissão de NF-e | Cargo: " + cargoLogado);
+        Label titulo = new Label("MotoPeças Brasil — Emissão de NF-e | Cargo: " + cargoLogado);
         titulo.setStyle("-fx-text-fill: #c8d6ea; -fx-font-size: 12px; -fx-font-weight: bold;");
         Region espaco = new Region();
         HBox.setHgrow(espaco, javafx.scene.layout.Priority.ALWAYS);
@@ -442,7 +442,7 @@ public class MainApp extends Application {
         StackPane telaComAviso = new StackPane(tela, notificacao);
         StackPane.setAlignment(notificacao, Pos.TOP_RIGHT);
         StackPane.setMargin(notificacao, new Insets(102, 22, 0, 0));
-        stage.setTitle("NFPeças Moto");
+        stage.setTitle("MotoPeças Brasil");
         stage.setScene(new Scene(telaComAviso, 1180, 760));
         stage.setResizable(true);
         stage.setMaximized(true);
@@ -1857,7 +1857,7 @@ public class MainApp extends Application {
                 "  <NFe>\n" +
                 "    <infNFe Id=\"NFe" + chave + "\">\n" +
                 "      <ide><natOp>Venda de mercadoria</natOp><mod>55</mod><serie>1</serie><nNF>1</nNF></ide>\n" +
-                "      <emit><CNPJ>99999999000199</CNPJ><xNome>Loja Moto Peças LTDA</xNome></emit>\n" +
+                "      <emit><CNPJ>99999999000199</CNPJ><xNome>MotoPeças Brasil LTDA</xNome></emit>\n" +
                 "      <dest><xNome>" + c.getNome() + "</xNome><documento>" + c.getDocumento() + "</documento></dest>\n" +
                 "      <det nItem=\"1\"><prod><cProd>" + p.getCodigo() + "</cProd><xProd>" + p.getDescricao() +
                 "</xProd><NCM>" + p.getNcm() + "</NCM><qCom>" + quantidade + "</qCom><vUnCom>" + numero(p.getPreco()) +
@@ -1884,7 +1884,7 @@ public class MainApp extends Application {
                 "Natureza da operação: Venda de mercadoria\n" +
                 "Data da operação: " + dataCompra.getText() + "\n\n" +
                 "[EMITENTE]\n" +
-                "Emitente: Loja Moto Peças LTDA | CNPJ 99.999.999/0001-99 | IE 123456789\n" +
+                "Emitente: MotoPeças Brasil LTDA | CNPJ 99.999.999/0001-99 | IE 123456789\n" +
                 "Endereço do emitente: Rua Principal, 100 - Centro - Solânea/PB | CEP 58225-000\n\n" +
                 "[DESTINATÁRIO]\n" +
                 "Destinatário: " + c.getNome() + " | Documento " + documentoTela + "\n" +
@@ -1945,7 +1945,7 @@ public class MainApp extends Application {
 
         g.drawRect(x, y, 355, 245);
         g.setFont(new java.awt.Font("Arial", java.awt.Font.BOLD, 20));
-        g.drawString("Loja Moto Peças LTDA", x + 18, y + 38);
+        g.drawString("MotoPeças Brasil LTDA", x + 18, y + 38);
         g.setFont(new java.awt.Font("Arial", java.awt.Font.PLAIN, 14));
         g.drawString("CNPJ: 99.999.999/0001-99", x + 18, y + 72);
         g.drawString("IE: 123456789", x + 18, y + 98);
@@ -2086,7 +2086,7 @@ public class MainApp extends Application {
         g.drawString("Chave de acesso: " + formatarChave(ultimaChave), x + 12, y + 105);
 
         g.setFont(new java.awt.Font("Arial", java.awt.Font.PLAIN, 10));
-        g.drawString("NFPeças Moto - DANFE gerado no balcão", x, 1715);
+        g.drawString("MotoPeças Brasil - DANFE gerado no balcão", x, 1715);
         g.drawString("Página 1 de 1", 1125, 1715);
         g.dispose();
         javax.imageio.ImageIO.write(img, "png", arquivoDanfe(ARQUIVO_DANFE_PNG));
@@ -2386,8 +2386,8 @@ public class MainApp extends Application {
     private boolean abrirOutlookComAnexos() {
         // Usa automação do Outlook para abrir e-mail com XML, PNG e TXT anexados.
         try {
-            String assunto = "NF-e 000001 - NFPeças Moto";
-            String corpo = "Olá,\r\n\r\nSegue em anexo a NF-e emitida pelo NFPeças Moto.\r\n\r\nArquivos anexados:\r\n- XML da NF-e\r\n- DANFE em imagem\r\n- DANFE em texto\r\n";
+            String assunto = "NF-e 000001 - MotoPeças Brasil";
+            String corpo = "Olá,\r\n\r\nSegue em anexo a NF-e emitida pelo MotoPeças Brasil.\r\n\r\nArquivos anexados:\r\n- XML da NF-e\r\n- DANFE em imagem\r\n- DANFE em texto\r\n";
             String comando =
                     "$outlook = New-Object -ComObject Outlook.Application; " +
                     "$mail = $outlook.CreateItem(0); " +
