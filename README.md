@@ -92,4 +92,4 @@ Use somente para estudo, salvo se houver permissão por escrito dos autores.
 
 ## Créditos
 
-Desenvolvido por Allan da Cruz Sousa.
+Desenvolvido por Allan da Cruz Sousa e Paulo Gabriel.
