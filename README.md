@@ -1,50 +1,95 @@
 # NFPeças Moto
 
-Sistema desktop em JavaFX para uma loja de motopeças cadastrar clientes, controlar peças, vender e gerar uma NF-e de estudo.
+Sistema desktop em JavaFX para uma loja de motopeças cadastrar clientes, controlar peças, fazer vendas e gerar uma NF-e de estudo.
 
-Ele não envia nada para a SEFAZ de verdade. A ideia aqui é aprender o caminho completo: cliente, peça, venda, XML, DANFE e arquivos organizados.
+Este projeto não envia nota para a SEFAZ. Ele foi feito para aprender o caminho de um sistema comercial: cadastro, venda, estoque, XML, DANFE e organização dos arquivos.
 
-Base usada para manter o código mais simples:
-[playlist JavaFX](https://youtube.com/playlist?list=PLqs4l_WmH-7CuxXcAJkTxJU20c2yqHKDz)
+## Código principal
 
-## O que tem no projeto
+- `MainApp.java`: tela principal, login, venda, emissão, DANFE e ações do sistema.
+- `Cliente.java`: dados do cliente.
+- `Produto.java`: dados das peças.
+- `assets/produtos/`: imagens usadas na tela de produtos.
+- `material/`: material de estudo usado como apoio.
 
-- `MainApp.java`, `Cliente.java`, `Produto.java` — código Java do sistema.
-- `assets/produtos/` — imagens das peças que aparecem na tela de produtos.
-- `arquivos/xml/` — XML da NF-e.
-- `arquivos/danfe/` — DANFE em texto e imagem.
+## Como rodar
 
-## Como compilar
+Você precisa ter o Java e o JavaFX configurados.
+
+Compile:
 
 ```bat
 javac --module-path javafx-sdk/lib --add-modules javafx.controls -d build *.java
 ```
 
-## Como abrir
+Abra:
 
 ```bat
 java --module-path javafx-sdk/lib --add-modules javafx.controls -cp build MainApp
 ```
 
-## O que já funciona
+## O que o sistema faz
 
 - Login com cargos.
 - Cadastro e busca de clientes.
 - Cadastro e busca de peças.
 - Consulta de CEP pelo ViaCEP.
-- Cálculo automático de venda, ICMS, desconto e estoque.
-- Emissão de XML simples de NF-e.
-- DANFE em imagem.
-- Envio por e-mail com anexos, quando o Outlook deixa.
-- Envio por outros aplicativos usando a janela do Windows.
+- Preenchimento automático de endereço quando possível.
+- Controle simples de estoque.
+- Cálculo de venda, desconto e ICMS.
+- Geração de XML de NF-e para estudo.
+- Geração de DANFE em imagem.
+- Visualização do DANFE.
+- Download dos arquivos gerados.
+- Envio por e-mail ou por aplicativos do Windows, quando o computador permitir.
 
-## Como o projeto foi montado
+## Arquivos gerados
 
-1. Janela principal em JavaFX.
-2. Login do operador.
-3. Classes de cliente e produto.
-4. Formulário de venda.
-5. Cálculo de total, ICMS e desconto.
-6. XML da NF-e.
-7. DANFE.
-8. Organização dos arquivos em pastas separadas.
+Durante o uso, o sistema pode gerar XML e DANFE nas pastas:
+
+```text
+arquivos/xml/
+arquivos/danfe/
+```
+
+Esses arquivos são resultado do uso do programa e não ficam salvos no GitHub.
+
+## Base de estudo
+
+O projeto foi adaptado para o tema de uma loja de motopeças, usando uma estrutura mais simples de JavaFX.
+
+Playlist usada como base de aprendizado:
+
+[JavaFX básico — playlist no YouTube](https://youtube.com/playlist?list=PLqs4l_WmH-7CuxXcAJkTxJU20c2yqHKDz)
+
+## Regras de uso
+
+Este projeto é de estudo e pertence aos autores.
+
+Não é permitido copiar, vender, publicar, modificar ou distribuir este projeto como se fosse seu sem autorização.
+
+Também não é permitido usar este sistema como emissão fiscal real. Ele não assina XML, não transmite para a SEFAZ e não substitui um emissor fiscal oficial.
+
+## Como pedir autorização
+
+Para solicitar direitos de uso, envie um pedido informando:
+
+- Nome completo.
+- E-mail para resposta.
+- Finalidade do uso.
+- Onde o projeto será usado ou publicado.
+- Se pretende modificar o código.
+- Se haverá uso comercial.
+- Quais créditos serão mantidos.
+
+O pedido será analisado antes de qualquer autorização.
+
+## Aviso importante
+
+Receber o código ou acessar este repositório não significa autorização automática de uso.
+
+Use somente para estudo, salvo se houver permissão por escrito dos autores.
+
+## Créditos
+
+Desenvolvido por Allan da Cruz Sousa.
