@@ -70,6 +70,41 @@ Não é permitido copiar, vender, publicar, modificar ou distribuir este projeto
 
 Também não é permitido usar este sistema como emissão fiscal real. Ele não assina XML, não transmite para a SEFAZ e não substitui um emissor fiscal oficial.
 
+## Políticas de uso
+
+Ao acessar, baixar ou utilizar este projeto, você concorda com as regras abaixo:
+
+### Uso permitido
+
+- Estudar o código.
+- Executar o sistema localmente para aprendizado.
+- Usar como referência em aulas, seminários ou apresentações, mantendo os créditos.
+- Analisar a estrutura de telas, classes e fluxo de emissão simulada.
+
+### Uso que precisa de autorização
+
+- Publicar o projeto em outro repositório.
+- Modificar o código e divulgar como versão própria.
+- Usar imagens, telas ou partes do código em outro projeto público.
+- Distribuir cópias para outras pessoas.
+- Usar o sistema em trabalho comercial, loja, empresa ou atendimento real.
+- Remover créditos dos autores.
+
+### Uso proibido
+
+- Vender o projeto.
+- Apresentar o sistema como emissor fiscal oficial.
+- Usar para gerar documento fiscal real.
+- Dizer que o projeto foi feito por outra pessoa.
+- Substituir os autores originais.
+- Usar o nome do projeto para enganar usuários ou clientes.
+
+### Responsabilidade
+
+Este sistema é apenas uma simulação educacional. Qualquer uso fora do contexto de estudo é responsabilidade de quem usar.
+
+Para emissão real de NF-e, é necessário seguir as regras da SEFAZ, usar certificado digital, assinatura XML, autorização oficial e validação contábil.
+
 ## Como pedir autorização
 
 Para solicitar direitos de uso, envie um pedido informando:
