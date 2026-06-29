@@ -1,0 +1,4 @@
+bin/
+*.class
+arquivos/danfe/*
+arquivos/xml/*
