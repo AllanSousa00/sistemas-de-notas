@@ -18,6 +18,12 @@ Ele não envia nada para a SEFAZ e não deve ser usado como emissor fiscal real.
 
 É preciso ter Java e JavaFX configurados no computador.
 
+Jeito mais simples:
+
+```bat
+rodar.cmd
+```
+
 Para compilar:
 
 ```bat
