@@ -100,3 +100,7 @@ O pedido precisa ser analisado antes. Ter acesso ao código não significa autor
 ## Créditos
 
 Desenvolvido por Allan da Cruz Sousa e Paulo Gabriel.
+
+## Créditos, licenças e políticas
+
+Consulte [CREDITOS_E_DIREITOS.md](CREDITOS_E_DIREITOS.md) para créditos, autoria, termos dos recursos de terceiros e observações sobre direitos de uso.
